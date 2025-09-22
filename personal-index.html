@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Landing Page Pribadi — Samantha</title>
+
+  <link rel="stylesheet" href="personal-style.css" />
+
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <meta name="description" content="Landing page pribadi yang responsif, interaktif, dan rapi dengan tema ungu & pink (HTML/CSS/JS native)."/>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <a href="#home" class="logo">Samantha Oprah <span>Colin</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav">
+      <i class='bx bx-menu'></i>
+    </button>
+
+    <nav id="nav" class="navbar" aria-label="Navigasi Utama">
+      <a href="#home" class="active">Home</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#languages">Languages</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home mulai -->
+  <section class="home section" id="home" aria-label="Beranda">
+    <div class="home-img">
+      <img src="profile.jpg" alt="Ilustrasi / foto profil" loading="lazy">
+    </div>
+
+    <div class="home-content">
+      <h1>Halo, saya <span>Samantha</span></h1>
+      <h3 class="typing">Saya <span class="typing-target" aria-live="polite"></span></h3>
+
+      <p class="lead">
+        Frontend enthusiast yang sedang belajar membuat UI bersih, interaktif, dan cepat.
+        Fokus pada HTML, CSS, dan JavaScript native yang rapi & mudah dipelihara.
+      </p>
+
+      <div class="quick-badges">
+        <span class="badge"><i class='bx bx-bolt'></i> Fast</span>
+        <span class="badge"><i class='bx bx-devices'></i> Responsive</span>
+        <span class="badge"><i class='bx bx-accessibility'></i> Accessible</span>
+      </div>
+
+      <div class="social-icons">
+        <a href="https://facebook.com" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+        <a href="https://instagram.com" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+        <a href="https://linkedin.com" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://github.com" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+      </div>
+
+      <div class="btn-group">
+        <a href="#contact" class="btn btn-ghost">Hire Me</a>
+      </div>
+    </div>
+  </section>
+<!-- Home Selesai -->
+
+<!-- Education MUlai -->
+  <section class="education section" id="education" aria-label="Riwayat Pendidikan">
+    <h2 class="heading">Education</h2>
+
+    <div class="timeline">
+
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-date">2024 - Sekarang</div>
+        <div class="timeline-content">
+          <h3>S1 Informatika</h3>
+          <p>Untar Jakarta </p>
+        </div>
+      </article>
+
+     
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-date">2021-2024</div>
+        <div class="timeline-content">
+          <h3>Sekolah Menengah Atas</h3>
+          <p>SMA Vianney Jakarta</p>
+        </div>
+      </article>
+
+    
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-date">2018-2021</div>
+        <div class="timeline-content">
+          <h3>Sekolah Menengah Pertama</h3>
+          <p>SMP Vianney Jakarta</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-date">2013-2018</div>
+        <div class="timeline-content">
+          <h3>Sekolah Dasar</h3>
+          <p>SD Kemurnian 2 Jakarta</p>
+        </div>
+      </article>
+
+      <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-date">2012-2013</div>
+        <div class="timeline-content">
+          <h3>Sekolah Dasar</h3>
+          <p>SD Methodist 3 Medan</p>
+        </div>
+      </article>
+
+        <article class="timeline-item">
+        <div class="timeline-dot" aria-hidden="true"></div>
+        <div class="timeline-date">2010-2012</div>
+        <div class="timeline-content">
+          <h3>Taman Kanak-Kanak</h3>
+          <p>TK Methodist 3 Medan</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+<!-- Pengalaman Kerja Mulai -->
+  <section class="experience section" id="experience" aria-label="Pengalaman Kerja">
+    <h2 class="heading">Experience</h2>
+
+    <div class="card-grid">
+      <article class="card reveal">
+        <div class="card-icon"><i class='bx bx-code-alt'></i></div>
+        <h3>Guru Les Matematika SD</h3>
+        <p>Mengajar matematika untuk siswa SD dengan pendekatan yang menyenangkan.</p>
+        <span class="meta">2025 • 6 Part-time</span>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon"><i class='bx bx-layout'></i></div>
+        <h3>Guru Les Bahasa Inggris</h3>
+        <p>Merancang materi ajar yang interaktif dan menyenangkan untuk siswa.</p>
+        <span class="meta">2024 • Part-time</span>
+      </article>
+
+      <article class="card reveal">
+        <div class="card-icon"><i class='bx bx-bug'></i></div>
+        <h3>Guru Les Bahasa Mandarin</h3>
+        <p>Mengajar Bahasa Mandarin dengan metode yang menyenangkan dan interaktif.</p>
+        <span class="meta">2023 • Part-time</span>
+      </article>
+
+     <article class="card reveal">
+        <div class="card-icon"><i class='bx bx-rocket'></i></div>
+        <h3>Guru Les Matematika SMP</h3>
+        <p>Mengajar matematika untuk siswa SMP dengan pendekatan yang menyenangkan.</p>
+        <span class="meta">2023 • Proyek</span>
+      </article>
+    </div>
+  </section>
+  <!-- Pengalaman Kerja Selesai -->
+
+  <!-- Kemampuan Bahasa Mulai -->
+  <section class="languages section" id="languages" aria-label="Kemampuan Bahasa">
+    <h2 class="heading">Languages</h2>
+
+    <div class="lang-list">
+      <!-- Bahasa Mandarin -->
+      <div class="lang-item">
+        <div class="lang-top">
+          <span class="lang-name">Mandarin</span>
+            <span class="lang-level chip">Conversational</span>
+        </div>
+        <div class="progress"><span style="--val:70%"></span></div>
+      </div>
+
+      <!-- Bahasa Inggris -->
+      <div class="lang-item">
+        <div class="lang-top">
+          <span class="lang-name">English</span>
+            <span class="lang-level chip">Conversational</span>
+        </div>
+        <div class="progress"><span style="--val:80%"></span></div>
+      </div>
+
+      <!-- Bahasa Indonesia -->
+      <div class="lang-item">
+        <div class="lang-top">
+          <span class="lang-name">Bahasa Indonesia</span>
+          <span class="lang-level chip">Native</span>
+        </div>
+        <div class="progress"><span style="--val:95%"></span></div>
+      </div>
+
+      <!-- Bahasa Hokkien -->
+      <div class="lang-item">
+        <div class="lang-top">
+          <span class="lang-name">Hokkien</span>
+          <span class="lang-level chip">Conversational</span>
+        </div>
+        <div class="progress"><span style="--val:60%"></span></div>
+      </div>
+    </div>
+  </section>
+  <!-- Kemampuan Bahasa Selesai -->
+
+  <!-- Kontak Mulai -->
+  <section class="contact section" id="contact" aria-label="Kontak">
+    <h2 class="heading">Contact Me</h2>
+
+    <div class="contact-wrap">
+      <div class="contact-card">
+        <h3>Ayo Kolaborasi!</h3>
+        <p>Saya terbuka untuk internship, freelance, dan proyek frontend ringan-menengah.</p>
+        <ul class="contact-info">
+          <li><i class='bx bx-envelope'></i> samantha@email.com</li>
+          <li><i class='bx bx-map'></i> Indonesia, GMT+7</li>
+        </ul>
+        <div class="social-row">
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+          <a href="#"><i class='bx bxl-github'></i></a>
+          <a href="#"><i class='bx bxl-instagram'></i></a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="input-group">
+          <label for="name">Nama</label>
+          <input type="text" id="name" name="name" placeholder="Nama lengkap" required>
+          <small class="error" data-for="name"></small>
+        </div>
+
+        <div class="input-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="nama@mail.com" required>
+          <small class="error" data-for="email"></small>
+        </div>
+
+        <div class="input-group">
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tulis pesan..." required></textarea>
+          <small class="error" data-for="message"></small>
+        </div>
+
+        <button type="submit" class="btn full">Kirim</button>
+        <p class="form-status" id="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Kontak Selesai -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Samantha Oprah Colin — Dibuat dengan HTML, CSS, dan JS native.</p>
+    <button id="to-top" class="to-top" aria-label="Kembali ke atas"><i class='bx bx-up-arrow-alt'></i></button>
+  </footer>
+
+  <!-- ======================= JS EKSTERNAL ============================== -->
+  <script src="personal-script.js"></script>
+</body>
+</html>
